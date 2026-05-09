@@ -10,7 +10,7 @@ authors = [
 
 dependencies = [
     # Core Django
-    "django>=5.2.0,<5.3",
+    "django>=5.2.14,<5.3",
     "psycopg[binary]>=3.2.0",
     "python-dotenv>=1.0.0",
     # Django REST Framework
