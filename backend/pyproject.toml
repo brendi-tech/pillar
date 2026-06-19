@@ -64,7 +64,7 @@ dependencies = [
     "django-storages[google]>=1.14.0", # Django storage backends for GCS/S3
     # Sources Integration
     "Unified-python-sdk>=0.48.0",
-    "cryptography>=41.0.0",
+    "cryptography>=48.0.1",
     # Code Parsing (GitHub code indexing)
     "tree-sitter>=0.23.0",
     "tree-sitter-python>=0.23.0",
