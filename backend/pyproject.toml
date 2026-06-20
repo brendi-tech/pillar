@@ -33,7 +33,7 @@ dependencies = [
     "channels-redis>=4.2.0", # Redis channel layer backend
     # LLM & AI
     "openai>=1.3.5",
-    "litellm>=1.0.0",
+    "litellm>=1.84.0",
     "cohere>=5.20.0",
     "google-generativeai>=0.8.5",
     # Document Processing & RAG
